@@ -1,0 +1,425 @@
+
+
+Fri Aug 28 00:52:34 GMT+03:00 2026
+/storage/emulated/0/crash.txt
+
+com.lulu.luluboxsuper
+/data/user/0/com.chiki.gg.online/files
+
+
+GG: 96.0 [15993]
+Android: 15
+SDK: 35
+vSpace: com.lulu.luluboxsuper
+Thread: main
+java.lang.NoSuchMethodError: No static method create()Landroidx/appcompat/app/AlertDialog$Builder; in class Landroid/ext/Alert; or its super classes (declaration of 'android.ext.Alert' appears in /data/user/0/com.chiki.gg.online/app_ded/tUIxnVeEGBvKSqOHeVppZf98sAwnn93q.dex)
+	at android.ext.g5.onClick(SourceFile:1)
+	at android.ext.MainService.zyzxan(SourceFile:9)
+	at android.ext.MainService.onHotKeyDetected(SourceFile:14)
+	at android.ext.MainService.onClick(SourceFile:10)
+	at android.view.View.performClick(View.java:8119)
+	at android.view.View.performClickInternal(View.java:8089)
+	at android.view.View.-$$Nest$mperformClickInternal(View.java:0)
+	at android.view.View$PerformClick.run(View.java:31825)
+	at android.os.Handler.handleCallback(Handler.java:959)
+	at android.os.Handler.dispatchMessage(Handler.java:100)
+	at android.os.Looper.loopOnce(Looper.java:282)
+	at android.os.Looper.loop(Looper.java:387)
+	at android.app.ActivityThread.main(ActivityThread.java:9500)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:600)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1005)
+
+Hash: 1-8-1787674988000-477897F5CB5D1214-13896 0-8-1787674988000-java.lang.NegativeArraySizeException: -59532-105300 2-8-1787674992000-BE382BA22CA371A7-2356168 113985384 1601 3121a600190
+
+Fri Aug 28 00:53:22 GMT+03:00 2026
+/storage/emulated/0/crash.txt
+
+com.lulu.luluboxsuper
+/data/user/0/com.chiki.gg.online/files
+
+
+GG: 96.0 [15993]
+Android: 15
+SDK: 35
+vSpace: com.lulu.luluboxsuper
+Thread: main
+java.lang.NoSuchMethodError: No static method create()Landroidx/appcompat/app/AlertDialog$Builder; in class Landroid/ext/Alert; or its super classes (declaration of 'android.ext.Alert' appears in /data/user/0/com.chiki.gg.online/app_ded/6hetdD06MNynHNwQm4ySwmU8DzxSWud0.dex)
+	at android.ext.g5.onClick(SourceFile:1)
+	at android.ext.MainService.zyzxan(SourceFile:9)
+	at android.ext.MainService.onHotKeyDetected(SourceFile:14)
+	at android.ext.MainService.onClick(SourceFile:10)
+	at android.view.View.performClick(View.java:8119)
+	at android.view.View.performClickInternal(View.java:8089)
+	at android.view.View.-$$Nest$mperformClickInternal(View.java:0)
+	at android.view.View$PerformClick.run(View.java:31825)
+	at android.os.Handler.handleCallback(Handler.java:959)
+	at android.os.Handler.dispatchMessage(Handler.java:100)
+	at android.os.Looper.loopOnce(Looper.java:282)
+	at android.os.Looper.loop(Looper.java:387)
+	at android.app.ActivityThread.main(ActivityThread.java:9500)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:600)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1005)
+
+Hash: 1-8-1787674988000-477897F5CB5D1214-13896 0-8-1787674988000-java.lang.NegativeArraySizeException: -59532-105300 2-8-1787674992000-BE382BA22CA371A7-2356168 113985384 1601 3121a600190
+
+Fri Aug 28 00:54:44 GMT+03:00 2026
+/storage/emulated/0/crash.txt
+
+com.lulu.luluboxsuper
+/data/user/0/com.chiki.gg.online/files
+
+
+GG: 96.0 [15993]
+Android: 15
+SDK: 35
+vSpace: com.lulu.luluboxsuper
+Thread: main
+java.lang.NoSuchMethodError: No static method create()Landroidx/appcompat/app/AlertDialog$Builder; in class Landroid/ext/Alert; or its super classes (declaration of 'android.ext.Alert' appears in /data/user/0/com.chiki.gg.online/app_ded/jfR6jGrAfQ8sEscCiUfTROmxat2aL340.dex)
+	at android.ext.g5.onClick(SourceFile:1)
+	at android.ext.MainService.zyzxan(SourceFile:9)
+	at android.ext.MainService.onHotKeyDetected(SourceFile:14)
+	at android.ext.MainService.onClick(SourceFile:10)
+	at android.view.View.performClick(View.java:8119)
+	at android.view.View.performClickInternal(View.java:8089)
+	at android.view.View.-$$Nest$mperformClickInternal(View.java:0)
+	at android.view.View$PerformClick.run(View.java:31825)
+	at android.os.Handler.handleCallback(Handler.java:959)
+	at android.os.Handler.dispatchMessage(Handler.java:100)
+	at android.os.Looper.loopOnce(Looper.java:282)
+	at android.os.Looper.loop(Looper.java:387)
+	at android.app.ActivityThread.main(ActivityThread.java:9500)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:600)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1005)
+
+Hash: 1-8-1787674988000-477897F5CB5D1214-13896 0-8-1787674988000-java.lang.NegativeArraySizeException: -59532-105300 2-8-1787674992000-BE382BA22CA371A7-2356168 113985384 1601 3121a600190
+
+Fri Aug 28 01:03:21 GMT+03:00 2026
+/storage/emulated/0/crash.txt
+
+com.lulu.luluboxsuper
+/data/user/0/com.chiki.gg.online/files
+
+
+GG: 96.0 [15993]
+Android: 15
+SDK: 35
+vSpace: com.lulu.luluboxsuper
+Thread: main
+java.lang.NoSuchMethodError: No static method create()Landroidx/appcompat/app/AlertDialog$Builder; in class Landroid/ext/Alert; or its super classes (declaration of 'android.ext.Alert' appears in /data/user/0/com.chiki.gg.online/app_ded/p7HLBUIW3wJ17CwCR3IbQT86osW0BAv4.dex)
+	at android.ext.g5.onClick(SourceFile:1)
+	at android.ext.MainService.zyzxan(SourceFile:9)
+	at android.ext.MainService.onHotKeyDetected(SourceFile:14)
+	at android.ext.MainService.onClick(SourceFile:10)
+	at android.view.View.performClick(View.java:8119)
+	at android.view.View.performClickInternal(View.java:8089)
+	at android.view.View.-$$Nest$mperformClickInternal(View.java:0)
+	at android.view.View$PerformClick.run(View.java:31825)
+	at android.os.Handler.handleCallback(Handler.java:959)
+	at android.os.Handler.dispatchMessage(Handler.java:100)
+	at android.os.Looper.loopOnce(Looper.java:282)
+	at android.os.Looper.loop(Looper.java:387)
+	at android.app.ActivityThread.main(ActivityThread.java:9500)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:600)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1005)
+
+Hash: 1-8-1787674988000-477897F5CB5D1214-13896 0-8-1787674988000-java.lang.NegativeArraySizeException: -59532-105300 2-8-1787674992000-BE382BA22CA371A7-2356168 113985384 1601 3121a600190
+
+Fri Aug 28 01:04:45 GMT+03:00 2026
+/storage/emulated/0/crash.txt
+
+com.lulu.luluboxsuper
+/data/user/0/com.chiki.gg.online/files
+
+
+GG: 96.0 [15993]
+Android: 15
+SDK: 35
+vSpace: com.lulu.luluboxsuper
+Thread: main
+java.lang.NoSuchMethodError: No static method create()Landroidx/appcompat/app/AlertDialog$Builder; in class Landroid/ext/Alert; or its super classes (declaration of 'android.ext.Alert' appears in /data/user/0/com.chiki.gg.online/app_ded/kLR6eIvCbetePOonFzBekjAKmyVju6n7.dex)
+	at android.ext.g5.onClick(SourceFile:1)
+	at android.ext.MainService.zyzxan(SourceFile:9)
+	at android.ext.MainService.onHotKeyDetected(SourceFile:14)
+	at android.ext.MainService.onClick(SourceFile:10)
+	at android.view.View.performClick(View.java:8119)
+	at android.view.View.performClickInternal(View.java:8089)
+	at android.view.View.-$$Nest$mperformClickInternal(View.java:0)
+	at android.view.View$PerformClick.run(View.java:31825)
+	at android.os.Handler.handleCallback(Handler.java:959)
+	at android.os.Handler.dispatchMessage(Handler.java:100)
+	at android.os.Looper.loopOnce(Looper.java:282)
+	at android.os.Looper.loop(Looper.java:387)
+	at android.app.ActivityThread.main(ActivityThread.java:9500)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:600)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1005)
+
+Hash: 1-8-1787674988000-477897F5CB5D1214-13896 0-8-1787674988000-java.lang.NegativeArraySizeException: -59532-105300 2-8-1787674992000-BE382BA22CA371A7-2356168 113985384 1601 3121a600190
+
+Fri Aug 28 01:05:35 GMT+03:00 2026
+/storage/emulated/0/crash.txt
+
+com.lulu.luluboxsuper
+/data/user/0/com.chiki.gg.online/files
+
+
+GG: 96.0 [15993]
+Android: 15
+SDK: 35
+vSpace: com.lulu.luluboxsuper
+Thread: main
+java.lang.IllegalStateException: Method is not implemented
+	at android.os.IBinder.getExtension(IBinder.java:278)
+	at android.app.OplusActivityTaskManager$2.create(OplusActivityTaskManager.java:232)
+	at android.app.OplusActivityTaskManager$2.create(OplusActivityTaskManager.java:226)
+	at android.util.Singleton.get(Singleton.java:44)
+	at android.app.OplusActivityTaskManager.getService(OplusActivityTaskManager.java:219)
+	at android.app.OplusActivityTaskManager.getActivityConfigs(OplusActivityTaskManager.java:1462)
+	at android.view.inputmethod.InputMethodManagerExtImpl.updateMatrixForPsActive(InputMethodManagerExtImpl.java:357)
+	at android.view.inputmethod.InputMethodManagerExtImpl.attachInfoToEditorInfo(InputMethodManagerExtImpl.java:306)
+	at android.view.inputmethod.InputMethodManager.startInputInner(InputMethodManager.java:3412)
+	at android.view.inputmethod.InputMethodManager.startInputOnWindowFocusGainInternal(InputMethodManager.java:1076)
+	at android.view.inputmethod.InputMethodManager.-$$Nest$mstartInputOnWindowFocusGainInternal(InputMethodManager.java:0)
+	at android.view.inputmethod.InputMethodManager$DelegateImpl.onPostWindowGainedFocus(InputMethodManager.java:913)
+	at android.view.ImeFocusController.onPostWindowFocus(ImeFocusController.java:151)
+	at android.view.ViewRootImpl.handleWindowFocusChanged(ViewRootImpl.java:5165)
+	at android.view.ViewRootImpl.-$$Nest$mhandleWindowFocusChanged(ViewRootImpl.java:0)
+	at android.view.ViewRootImpl$ViewRootHandler.handleMessageImpl(ViewRootImpl.java:7605)
+	at android.view.ViewRootImpl$ViewRootHandler.handleMessage(ViewRootImpl.java:7495)
+	at android.os.Handler.dispatchMessage(Handler.java:107)
+	at android.os.Looper.loopOnce(Looper.java:282)
+	at android.os.Looper.loop(Looper.java:387)
+	at android.app.ActivityThread.main(ActivityThread.java:9500)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:600)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1005)
+
+Hash: 1-8-1787674988000-477897F5CB5D1214-13896 0-8-1787674988000-java.lang.NegativeArraySizeException: -59532-105300 2-8-1787674992000-BE382BA22CA371A7-2356168 113985384 1601 3121a600190
+
+Fri Aug 28 01:06:07 GMT+03:00 2026
+/storage/emulated/0/crash.txt
+
+com.lulu.luluboxsuper
+/data/user/0/com.chiki.gg.online/files
+
+
+GG: 96.0 [15993]
+Android: 15
+SDK: 35
+vSpace: com.lulu.luluboxsuper
+Thread: main
+java.lang.NoSuchMethodError: No static method create()Landroidx/appcompat/app/AlertDialog$Builder; in class Landroid/ext/Alert; or its super classes (declaration of 'android.ext.Alert' appears in /data/user/0/com.chiki.gg.online/app_ded/g8FqwhO4qUvmrdufmYwkVgGGnyhj4UIg.dex)
+	at android.ext.g5.onClick(SourceFile:1)
+	at android.ext.MainService.zyzxan(SourceFile:9)
+	at android.ext.MainService.onHotKeyDetected(SourceFile:14)
+	at android.ext.MainService.onClick(SourceFile:10)
+	at android.view.View.performClick(View.java:8119)
+	at android.view.View.performClickInternal(View.java:8089)
+	at android.view.View.-$$Nest$mperformClickInternal(View.java:0)
+	at android.view.View$PerformClick.run(View.java:31825)
+	at android.os.Handler.handleCallback(Handler.java:959)
+	at android.os.Handler.dispatchMessage(Handler.java:100)
+	at android.os.Looper.loopOnce(Looper.java:282)
+	at android.os.Looper.loop(Looper.java:387)
+	at android.app.ActivityThread.main(ActivityThread.java:9500)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:600)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1005)
+
+Hash: 1-8-1787674988000-477897F5CB5D1214-13896 0-8-1787674988000-java.lang.NegativeArraySizeException: -59532-105300 2-8-1787674992000-BE382BA22CA371A7-2356168 113985384 1601 3121a600190
+
+Fri Aug 28 01:15:48 GMT+03:00 2026
+/storage/emulated/0/crash.txt
+
+com.lulu.luluboxsuper
+/data/user/0/com.chiki.gg.online/files
+
+
+GG: 96.0 [15993]
+Android: 15
+SDK: 35
+vSpace: com.lulu.luluboxsuper
+Thread: main
+java.lang.NoSuchMethodError: No static method create()Landroidx/appcompat/app/AlertDialog$Builder; in class Landroid/ext/Alert; or its super classes (declaration of 'android.ext.Alert' appears in /data/user/0/com.chiki.gg.online/app_ded/6LaFt5MT4bMXSH8LDTrGwwQmparDcy3B.dex)
+	at android.ext.g5.onClick(SourceFile:1)
+	at android.ext.MainService.zyzxan(SourceFile:9)
+	at android.ext.MainService.onHotKeyDetected(SourceFile:14)
+	at android.ext.MainService.onClick(SourceFile:10)
+	at android.view.View.performClick(View.java:8119)
+	at android.view.View.performClickInternal(View.java:8089)
+	at android.view.View.-$$Nest$mperformClickInternal(View.java:0)
+	at android.view.View$PerformClick.run(View.java:31825)
+	at android.os.Handler.handleCallback(Handler.java:959)
+	at android.os.Handler.dispatchMessage(Handler.java:100)
+	at android.os.Looper.loopOnce(Looper.java:282)
+	at android.os.Looper.loop(Looper.java:387)
+	at android.app.ActivityThread.main(ActivityThread.java:9500)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:600)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1005)
+
+Hash: 1-8-1787674988000-477897F5CB5D1214-13896 0-8-1787674988000-java.lang.NegativeArraySizeException: -59532-105300 2-8-1787674992000-BE382BA22CA371A7-2356168 113985384 1601 3121a600190
+
+Fri Aug 28 01:16:24 GMT+03:00 2026
+/storage/emulated/0/crash.txt
+
+com.chiki.gg.online
+/data/user/0/com.chiki.gg.online/files
+
+
+GG: 96.0 [15993]
+Android: 15
+SDK: 35
+vSpace: com.chiki.gg.online
+Thread: main
+java.lang.NoSuchMethodError: No static method create()Landroidx/appcompat/app/AlertDialog$Builder; in class Landroid/ext/Alert; or its super classes (declaration of 'android.ext.Alert' appears in /data/user/0/com.chiki.gg.online/app_ded/ryaoNBZBPeIwgPjtTWAOofREoVXmtwCm.dex)
+	at android.ext.g5.onClick(SourceFile:1)
+	at android.ext.MainService.zyzxan(SourceFile:9)
+	at android.ext.MainService.onHotKeyDetected(SourceFile:14)
+	at android.ext.MainService.onClick(SourceFile:10)
+	at android.view.View.performClick(View.java:8119)
+	at android.view.View.performClickInternal(View.java:8089)
+	at android.view.View.-$$Nest$mperformClickInternal(View.java:0)
+	at android.view.View$PerformClick.run(View.java:31825)
+	at android.os.Handler.handleCallback(Handler.java:959)
+	at android.os.Handler.dispatchMessage(Handler.java:100)
+	at android.os.Looper.loopOnce(Looper.java:282)
+	at android.os.Looper.loop(Looper.java:387)
+	at android.app.ActivityThread.main(ActivityThread.java:9500)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:600)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1005)
+
+Hash: 1-8-1787674988000-477897F5CB5D1214-13896 0-8-1787674988000-java.lang.NegativeArraySizeException: -59532-105300 2-8-1787674992000-BE382BA22CA371A7-2356168 113985384 1601 3121a600190
+
+Fri Aug 28 01:16:50 GMT+03:00 2026
+/storage/emulated/0/crash.txt
+
+com.chiki.gg.online
+/data/user/0/com.chiki.gg.online/files
+
+
+GG: 96.0 [15993]
+Android: 15
+SDK: 35
+vSpace: com.chiki.gg.online
+Thread: main
+java.lang.NoSuchMethodError: No static method create()Landroidx/appcompat/app/AlertDialog$Builder; in class Landroid/ext/Alert; or its super classes (declaration of 'android.ext.Alert' appears in /data/user/0/com.chiki.gg.online/app_ded/VKQUaCovDEM1adMD5aJixt7RIlEgRqjy.dex)
+	at android.ext.g5.onClick(SourceFile:1)
+	at android.ext.MainService.zyzxan(SourceFile:9)
+	at android.ext.MainService.onHotKeyDetected(SourceFile:14)
+	at android.ext.MainService.onClick(SourceFile:10)
+	at android.view.View.performClick(View.java:8119)
+	at android.view.View.performClickInternal(View.java:8089)
+	at android.view.View.-$$Nest$mperformClickInternal(View.java:0)
+	at android.view.View$PerformClick.run(View.java:31825)
+	at android.os.Handler.handleCallback(Handler.java:959)
+	at android.os.Handler.dispatchMessage(Handler.java:100)
+	at android.os.Looper.loopOnce(Looper.java:282)
+	at android.os.Looper.loop(Looper.java:387)
+	at android.app.ActivityThread.main(ActivityThread.java:9500)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:600)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1005)
+
+Hash: 1-8-1787674988000-477897F5CB5D1214-13896 0-8-1787674988000-java.lang.NegativeArraySizeException: -59532-105300 2-8-1787674992000-BE382BA22CA371A7-2356168 113985384 1601 3121a600190
+
+Fri Aug 28 01:18:13 GMT+03:00 2026
+/storage/emulated/0/crash.txt
+
+com.chiki.gg.online
+/data/user/0/com.chiki.gg.online/files
+
+
+GG: 96.0 [15993]
+Android: 15
+SDK: 35
+vSpace: com.chiki.gg.online
+Thread: main
+java.lang.NoSuchMethodError: No static method create()Landroidx/appcompat/app/AlertDialog$Builder; in class Landroid/ext/Alert; or its super classes (declaration of 'android.ext.Alert' appears in /data/user/0/com.chiki.gg.online/app_ded/6IaYEwzIm7GVwSmKCP1QxOTPl6W9GAiX.dex)
+	at android.ext.g5.onClick(SourceFile:1)
+	at android.ext.MainService.zyzxan(SourceFile:9)
+	at android.ext.MainService.onHotKeyDetected(SourceFile:14)
+	at android.ext.MainService.onClick(SourceFile:10)
+	at android.view.View.performClick(View.java:8119)
+	at android.view.View.performClickInternal(View.java:8089)
+	at android.view.View.-$$Nest$mperformClickInternal(View.java:0)
+	at android.view.View$PerformClick.run(View.java:31825)
+	at android.os.Handler.handleCallback(Handler.java:959)
+	at android.os.Handler.dispatchMessage(Handler.java:100)
+	at android.os.Looper.loopOnce(Looper.java:282)
+	at android.os.Looper.loop(Looper.java:387)
+	at android.app.ActivityThread.main(ActivityThread.java:9500)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:600)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1005)
+
+Hash: 1-8-1787674988000-477897F5CB5D1214-13896 0-8-1787674988000-java.lang.NegativeArraySizeException: -59532-105300 2-8-1787674992000-BE382BA22CA371A7-2356168 113985384 1601 3121a600190
+
+Fri Aug 28 01:24:54 GMT+03:00 2026
+/storage/emulated/0/crash.txt
+
+com.chiki.gg.online
+/data/user/0/com.chiki.gg.online/files
+
+
+GG: 96.0 [15993]
+Android: 15
+SDK: 35
+vSpace: com.chiki.gg.online
+Thread: main
+java.lang.NoSuchMethodError: No static method create()Landroidx/appcompat/app/AlertDialog$Builder; in class Landroid/ext/Alert; or its super classes (declaration of 'android.ext.Alert' appears in /data/user/0/com.chiki.gg.online/app_ded/nzHW5TNkPaPGBghcX109a25bGtzTiR26.dex)
+	at android.ext.g5.onClick(SourceFile:1)
+	at android.ext.MainService.zyzxan(SourceFile:9)
+	at android.ext.MainService.onHotKeyDetected(SourceFile:14)
+	at android.ext.MainService.onClick(SourceFile:10)
+	at android.view.View.performClick(View.java:8119)
+	at android.view.View.performClickInternal(View.java:8089)
+	at android.view.View.-$$Nest$mperformClickInternal(View.java:0)
+	at android.view.View$PerformClick.run(View.java:31825)
+	at android.os.Handler.handleCallback(Handler.java:959)
+	at android.os.Handler.dispatchMessage(Handler.java:100)
+	at android.os.Looper.loopOnce(Looper.java:282)
+	at android.os.Looper.loop(Looper.java:387)
+	at android.app.ActivityThread.main(ActivityThread.java:9500)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:600)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1005)
+
+Hash: 1-8-1787674988000-477897F5CB5D1214-13896 0-8-1787674988000-java.lang.NegativeArraySizeException: -59532-105300 2-8-1787674992000-BE382BA22CA371A7-2356168 113985384 1601 3121a600190
+
+Fri Aug 28 01:39:02 GMT+03:00 2026
+/storage/emulated/0/crash.txt
+
+com.lulu.luluboxsuper
+/data/user/0/com.chiki.gg.online/files
+
+
+GG: 96.0 [15993]
+Android: 15
+SDK: 35
+vSpace: com.lulu.luluboxsuper
+Thread: main
+java.lang.NoSuchMethodError: No static method create()Landroidx/appcompat/app/AlertDialog$Builder; in class Landroid/ext/Alert; or its super classes (declaration of 'android.ext.Alert' appears in /data/user/0/com.chiki.gg.online/app_ded/5FPnKlFGt8ZlP8O2ZtC8glnn4j56Bjpn.dex)
+	at android.ext.g5.onClick(SourceFile:1)
+	at android.ext.MainService.zyzxan(SourceFile:9)
+	at android.ext.MainService.onHotKeyDetected(SourceFile:14)
+	at android.ext.MainService.onClick(SourceFile:10)
+	at android.view.View.performClick(View.java:8119)
+	at android.view.View.performClickInternal(View.java:8089)
+	at android.view.View.-$$Nest$mperformClickInternal(View.java:0)
+	at android.view.View$PerformClick.run(View.java:31825)
+	at android.os.Handler.handleCallback(Handler.java:959)
+	at android.os.Handler.dispatchMessage(Handler.java:100)
+	at android.os.Looper.loopOnce(Looper.java:282)
+	at android.os.Looper.loop(Looper.java:387)
+	at android.app.ActivityThread.main(ActivityThread.java:9500)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:600)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1005)
+
+Hash: 1-8-1787674988000-477897F5CB5D1214-13896 0-8-1787674988000-java.lang.NegativeArraySizeException: -59532-105300 2-8-1787674992000-BE382BA22CA371A7-2356168 113985384 1601 3121a600190
